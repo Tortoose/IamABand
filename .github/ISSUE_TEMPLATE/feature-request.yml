@@ -1,0 +1,29 @@
+name: Suggest a feature
+description: Share an idea that would make I Am a Band more useful to you.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search existing issues](https://github.com/Tortoose/IamABand/issues?q=is%3Aissue) first. If someone has suggested your idea, add a 👍 or explain how you’d use it.
+
+        **This request is public.** Leave out personal information, recordings, songs and lyrics.
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      placeholder: I’m learning a short guitar solo and keep losing my place when I rewind.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would you like the app to work?
+      placeholder: I’d like to mark the start and end of the solo and repeat just that section.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What else have you tried?
+      description: Share any workarounds or other approaches you’ve considered.

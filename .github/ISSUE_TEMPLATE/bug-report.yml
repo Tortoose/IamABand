@@ -1,0 +1,56 @@
+name: Report a bug
+description: Tell us what went wrong in I Am a Band on Android.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search existing issues](https://github.com/Tortoose/IamABand/issues?q=is%3Aissue) first. If you find the same bug, add your details there.
+
+        **This report is public.** Leave out personal information, recordings, songs and lyrics. Crop or blur private details in screenshots.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include any error message you saw and how often the problem occurs.
+      placeholder: When I pause and resume playback, the vocals come back even though the mixer still shows them as muted.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: If it happened only once, describe what you were doing just before it happened.
+      placeholder: |
+        1. Play a prepared song from the Library.
+        2. Tap Vocals to mute them.
+        3. Pause and resume from the lock screen.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: The vocals should stay muted when I resume playback.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: I Am a Band version
+      description: Look for the version in Android’s App info screen. Enter “unknown” if you can’t find it.
+      placeholder: "1.0.3"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model and Android version
+      placeholder: Google Pixel 8, Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Audio details or screenshots
+      description: For audio issues, mention the file format, whether other songs are affected, and how you listen (speaker, Bluetooth or Cast). You can attach a cropped screenshot here.
